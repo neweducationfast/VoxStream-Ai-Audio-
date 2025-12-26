@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VoxStream AI - Professional Text-to-Speech Studio",
+  "description": "A high-fidelity speech synthesis application using Gemini 2.5 TTS. Convert unlimited text to natural-sounding bold female voices, refine content with AI, and download high-quality audio files.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
